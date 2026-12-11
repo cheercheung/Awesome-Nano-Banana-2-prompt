@@ -45,8 +45,6 @@ npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banan
 npx skills add EvoLinkAI/Awesome-Nano-Banana-3-prompt-library --skill nano-banana-live2d
 ```
 
-<p align="center"><img src="assets/skills/live2d-rig-viewer.jpg" alt="The rig viewer page made by the Live2D skill: a twin-tailed schoolgirl in the centre, expressions and motions on the left, a toolbar on top, and angle, eye, body and physics sliders with a part-layer checklist on the right" width="100%"></p>
-
 **🎞️ 2.5D motion poster**: one image becomes a layered 2.5D parallax video plus the layer assets; give it a product or a headline and it also makes a 3D text poster with the words behind the subject.
 
 ```bash
